@@ -22,7 +22,7 @@ BookStack с поддержкой Theme System Modules и активной те�
 Создайте резервную копию активной темы и базы данных. См. [применение тем и расширений](https://www.bookstackapp.com/hacks/applying/). Из каталога приложения от имени пользователя BookStack:
 
 ```sh
-php artisan bookstack:install-module https://github.com/avmaksimov/bookstack-api-readonly/releases/latest/download/bookstack-api-readonly.zip
+php artisan bookstack:install-module https://github.com/Maxima-Pridex/bookstack-api-readonly/releases/latest/download/bookstack-api-readonly.zip
 ```
 
 Либо скачайте установочный ZIP из Releases (не автоматически создаваемый архив исходников):
@@ -60,11 +60,11 @@ docker exec -it -u abc -w /app/www bookstack php artisan bookstack:install-modul
 
 ## Другие модули
 
-- [BookStack DOCX Export](https://github.com/avmaksimov/bookstack-export-docx)
-- [BookStack Export Menu](https://github.com/avmaksimov/bookstack-export-menu)
-- [BookStack Permalinks](https://github.com/avmaksimov/bookstack-permalinks)
+- [BookStack DOCX Export](https://github.com/Maxima-Pridex/bookstack-export-docx) — Экспорт страниц, глав и книг в Microsoft Word (.docx).
+- [BookStack Export Menu](https://github.com/Maxima-Pridex/bookstack-export-menu) — Персональная настройка штатного меню экспорта: видимость и порядок форматов.
+- [BookStack Permalinks](https://github.com/Maxima-Pridex/bookstack-permalinks) — Постоянные ссылки на полки, книги, главы и страницы, включая поиск ссылок в редакторе.
 
-Модули не зависят друг от друга.
+Каждый модуль можно установить независимо от остальных.
 
 ## Разработка
 

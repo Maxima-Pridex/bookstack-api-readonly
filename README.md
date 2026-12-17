@@ -22,7 +22,7 @@ BookStack with Theme System Modules support and an active theme. Reviewed agains
 Back up the active theme and database. See [Applying themes and hacks](https://www.bookstackapp.com/hacks/applying/). From the BookStack application directory, as the application user, install the named release asset (not GitHub's automatically generated source archive):
 
 ```sh
-php artisan bookstack:install-module https://github.com/avmaksimov/bookstack-api-readonly/releases/latest/download/bookstack-api-readonly.zip
+php artisan bookstack:install-module https://github.com/Maxima-Pridex/bookstack-api-readonly/releases/latest/download/bookstack-api-readonly.zip
 ```
 
 Or install a downloaded ZIP:
@@ -60,11 +60,11 @@ First revoke the affected privileged tokens or remove their privileged permissio
 
 ## Related modules
 
-- [BookStack DOCX Export](https://github.com/avmaksimov/bookstack-export-docx)
-- [BookStack Export Menu](https://github.com/avmaksimov/bookstack-export-menu)
-- [BookStack Permalinks](https://github.com/avmaksimov/bookstack-permalinks)
+- [BookStack DOCX Export](https://github.com/Maxima-Pridex/bookstack-export-docx) — Export pages, chapters and books to Microsoft Word (.docx).
+- [BookStack Export Menu](https://github.com/Maxima-Pridex/bookstack-export-menu) — Personalize the native export menu, including format visibility and ordering.
+- [BookStack Permalinks](https://github.com/Maxima-Pridex/bookstack-permalinks) — Permanent links to shelves, books, chapters and pages, including link search in the editor.
 
-These modules can be used independently.
+Each module can be installed independently.
 
 ## Development
 

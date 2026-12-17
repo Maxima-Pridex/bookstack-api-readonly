@@ -18,7 +18,7 @@ GitHub Actions runs tests, validates the tag and manifest, packages the installa
 Install using the exact release asset URL, for example:
 
 ```sh
-php artisan bookstack:install-module https://github.com/avmaksimov/bookstack-api-readonly/releases/download/v1.0.0/bookstack-api-readonly.zip
+php artisan bookstack:install-module https://github.com/Maxima-Pridex/bookstack-api-readonly/releases/download/v1.0.0/bookstack-api-readonly.zip
 ```
 
 Use a disposable BookStack instance for the live tests in `tests/integration.md`. After acceptance, edit the existing GitHub release, clear **This is a pre-release**, choose **Set as latest release**, and save. No rebuilding or retagging is needed. The latest stable release URL will then point to the accepted ZIP. If acceptance fails, leave it marked as a pre-release and publish a new patch version.
