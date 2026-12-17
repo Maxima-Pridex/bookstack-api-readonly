@@ -1,0 +1,5 @@
+{
+  "name": "BookStack API Read-only",
+  "description": "Restrict selected API tokens to read-only HTTP methods.",
+  "version": "1.0.0"
+}
